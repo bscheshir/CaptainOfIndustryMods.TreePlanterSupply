@@ -1,0 +1,12 @@
+﻿{
+	"id": "TreePlanterSupply",
+	"display_name": "Tree Planter Supply",
+	"description_short": "New tree planters now come equipped with a radio, letting you assign flatbed trucks to deliver saplings directly in the field.",
+	"description_long": "Upgrade your tree planter fleet (diesel and hydrogen) by replacing older planters with newly built ones. New tree planters now come equipped with a radio, letting them stay in touch with assigned flatbed trucks and call them in to deliver saplings directly in the field. Build new planters in place of those created before enabling the mod, since older units lack a radio and cannot accept truck assignments. Assigned flatbed trucks load saplings from forestry tower storages or zone storages, follow the new planter, refill it when empty, and top it up before leaving for fuel.",
+	"version": "0.1.0",
+	"authors": [ "BSCheshir" ],
+	"min_game_version": "0.8.9",
+	"primary_dlls": [ "TreePlanterSupply.dll" ],
+	"non_locking_dll_load": true,
+	"can_add_to_saved_game": true
+}

@@ -1,0 +1,10 @@
+[
+	[
+		"TreePlanterSupply.AssignedTrucksTooltip",
+		"Назначьте грузовики для подвоза саженцев напрямую к лесопосадочной машине в поле."
+	],
+	[
+		"TreePlanterSupply.WaitForSaplingsJob",
+		"Жду грузовик с саженцами"
+	]
+]
