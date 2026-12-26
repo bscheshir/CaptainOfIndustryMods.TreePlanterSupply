@@ -33,11 +33,11 @@ If you install the mod via COI Hub or the in-game mod browser, skip this section
 ## Troubleshooting and docs
 
 - Game and mod logs are written to `%APPDATA%/Captain of Industry/Logs`.
-- Official Captain of Industry modding guide: https://coigame.com
+- Official Captain of Industry modding guide: https://coigame.com/Modding
 
 ---
 
-# TreePlanterSupply (Русский)
+# Выделенные грузовики для снабжения лесопосадочных машин саженцами (TreePlanterSupply)
 
 Скриптовый мод для **Captain of Industry** (C# DLL).
 
@@ -72,4 +72,4 @@ If you install the mod via COI Hub or the in-game mod browser, skip this section
 ## Диагностика и документация
 
 - Логи игры и модов пишутся в `%APPDATA%/Captain of Industry/Logs`.
-- Официальный гайд по моддингу Captain of Industry: https://coigame.com
+- Официальный гайд по моддингу Captain of Industry: https://coigame.com/Modding
